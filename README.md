@@ -77,6 +77,17 @@ npx playwright install chromium webkit
 | `npm run typecheck`            | Run TypeScript compiler (`tsc`) type checking                                         |
 | `npm run check-external-links` | Check HTTP status of external URLs across `.md` and `.mdx` files                      |
 
+To generate the SonarCloud LCOV report locally, run:
+
+```sh
+PLAYWRIGHT_COVERAGE=1 npm run build
+PLAYWRIGHT_COVERAGE=1 npm test
+```
+
+Coverage is collected from Chromium; WebKit tests still run but do not contribute
+coverage. CI uploads the report to SonarCloud using `SONAR_TOKEN`.
+The SonarCloud project must be imported with automatic analysis disabled.
+
 ### Utility Scripts (`scripts/`)
 
 - `node scripts/check-css-classes.mjs` — Compares CSS classes defined in `src/css/custom.css` against classes used in `src/` and `build/`.

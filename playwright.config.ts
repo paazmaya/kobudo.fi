@@ -4,6 +4,8 @@ export default defineConfig({
   // Directory where test files are located
   // https://playwright.dev/docs/test-configuration#test-directory
   testDir: "./tests",
+  globalSetup: "./tests/coverage-setup.ts",
+  globalTeardown: "./tests/coverage-teardown.ts",
 
   // Run all tests in parallel using multiple workers
   // https://playwright.dev/docs/test-parallel

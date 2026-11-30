@@ -21,6 +21,8 @@ permissions: {}
 jobs:
   lint-and-test:
     runs-on: ubuntu-latest
+    env:
+      PLAYWRIGHT_COVERAGE: "1"
     permissions:
       contents: read
     steps:
@@ -28,6 +30,7 @@ jobs:
         # https://github.com/chainguard-actions/actions-checkout
         uses: chainguard-actions/actions-checkout@37298d8de412b35988dd165ffae45f45b329d365 # v7.0.1
         with:
+          fetch-depth: 0
           lfs: true
           persist-credentials: false
 
@@ -65,8 +68,32 @@ jobs:
         run: npx playwright install --with-deps chromium webkit
 
       - name: Run Playwright tests
+        id: playwright
         # Runs "npm run serve"
         run: npm test
+
+      - name: Verify coverage report
+        id: coverage_report
+        if: ${{ !cancelled() && steps.playwright.outcome != 'skipped' }}
+        run: |
+          node --input-type=module -e '
+          import { existsSync, readFileSync } from "node:fs";
+          const report = readFileSync("coverage/lcov.info", "utf8");
+          const files = [...report.matchAll(/^SF:(.+)$/gm)].map((match) => match[1]);
+          if (!files.length || files.some((file) => !file.startsWith("src/") || !existsSync(file))) {
+            throw new Error("Coverage report does not map to project source files");
+          }
+          '
+
+      - name: SonarCloud scan
+        if: ${{ !cancelled() && steps.coverage_report.outcome == 'success' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
+        uses: chainguard-actions/SonarSource-sonarqube-scan-action@43df256a783c68d883d9e02746cded2bd1e1258b # v8.4.1
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+
+      - name: Explain skipped SonarCloud scan
+        if: ${{ !cancelled() && steps.coverage_report.outcome == 'success' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
+        run: echo "::notice::SonarCloud scan skipped because fork pull requests cannot access SONAR_TOKEN."
 
       - name: Upload test results
         uses: chainguard-actions/actions-upload-artifact@c91615377dcc230c6b156542d25044f9b8d80dd8 # v7.0.2

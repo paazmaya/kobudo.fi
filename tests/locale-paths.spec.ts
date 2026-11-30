@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures";
 import { FI_TO_EN, EN_TO_FI } from "../src/utils/localePaths";
 
 const ROOT = process.cwd();

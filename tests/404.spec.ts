@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures";
 
 // 404 page structure
 const notFoundPageSnapshot = `- main:

@@ -236,6 +236,14 @@ const config: Config = {
   // Custom plugins for additional functionality
   // https://docusaurus.io/docs/api/plugin-methods
   plugins: [
+    function browserCoveragePlugin() {
+      return {
+        name: "browser-coverage-sourcemaps",
+        configureWebpack() {
+          return process.env.PLAYWRIGHT_COVERAGE === "1" ? { devtool: "source-map" } : {};
+        },
+      };
+    },
     // Tailwind CSS integration plugin
     async function tailwindPlugin(_context: unknown, _options: unknown) {
       return {
