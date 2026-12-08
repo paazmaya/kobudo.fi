@@ -32,129 +32,129 @@ const HOME_COPY: Record<
   }
 > = {
   fi: {
-    heroAlt: "Perinteisiä okinawalaisia kobudo-aseita dojon seinämää vasten",
+    heroAlt: "Perinteisiä Ryukyu-kobudon aseita harjoitussalin seinää vasten",
     heroSubtitle:
-      "Ryukyu-saarten aseelliset kamppailulajit — niiden historia, sukulinjat, välineet ja katat. Tutkimusresurssi, joka jäljittää perinteitä Ryukyu-kuningaskunnasta nykypäivään.",
+      "Ryukyu-saarten asetaidot: historia, sukulinjat, aseet ja katat. Tutkimussivusto, joka seuraa perinteitä Ryukyu-kuningaskunnan ajoista nykypäivään.",
     cardsHeading: "Tutustu sivustoon",
     readMore: "Lue lisää →",
     cardAria: (title) => `Siirry osioon: ${title}`,
     layoutDescription:
-      "Ryukyulaiset aseelliset kamppailulajit — historia, tyylit ja katat. Tutkimusresurssi todennettavilla lähteillä.",
-    ogTitle: "Ryukyu Kobudo — Ryukyulaiset aseelliset kamppailulajit",
+      "Ryukyu-saarten asetaidot: historia, tyylit ja katat. Tutkimussivusto, jonka tiedot perustuvat tarkistettaviin lähteisiin.",
+    ogTitle: "Ryukyu Kobudo — Ryukyu-saarten asetaidot",
     ogDescription:
-      "Ryukyu-saarten aseellisten kamppailulajien historia, sukulinjat, aseet ja katat — tutkimusresurssi.",
-    jsonLdDescription: "Ryukyulaiset aseelliset kamppailulajit — historia, tyylit ja katat",
+      "Ryukyu-saarten asetaitojen historia, sukulinjat, aseet ja katat — tutkimussivusto.",
+    jsonLdDescription: "Ryukyu-saarten asetaidot: historia, tyylit ja katat",
     cards: [
       {
         title: "Historia",
         description:
-          "Ryukyu-kuningaskunnasta Pechin-sotilasvirkailijaluokkaan ja Taira Shinkenin nykyaikaiseen säilytystyöhön. Tutustu siihen, miten aseelliset kamppailutaidot säilyivät vuosisatojen poliittisten murrosten läpi.",
+          "Ryukyu-kuningaskunnasta pechin-sotilasluokan kautta Taira Shinkenin nykyaikaiseen perinteen säilyttämistyöhön. Tutustu siihen, miten asetaidot säilyivät vuosisatojen poliittisten murrosten yli.",
         href: "/historia/",
-        imgAlt: "Kuviteltu kartta Ryukyu-saarista vanhan kalligrafian kanssa",
+        imgAlt: "Ryukyu-saarten kuviteltu kartta vanhalla kalligrafialla",
         imgSrc: "/img/card-ryukyu-map.png",
       },
       {
         title: "Tyylit ja koulukunnat",
         description:
-          "Ryukyu Kobujutsu, Matayoshi Kobudo, Yamane-ryū ja muut — kullakin linjalla on omat tekniikkansa ja nimettyjen mestareiden kautta välittynyt perinteensä.",
+          "Ryūkyū Kobujutsu, Matayoshi Kobudō, Yamane-ryū ja muut — jokaisella linjalla on omat tekniikkansa ja nimettyjen opettajien välittämä perinteensä.",
         href: "/tyylit/",
-        imgAlt: "Sukupuu okinawalaisten kobudo-tyylien välillä",
+        imgAlt: "Ryukyu-kobudon tyylien sukulinjakaavio",
         imgSrc: "/img/card-lineage-scroll.png",
       },
       {
         title: "Perinteiset aseet",
         description:
-          "Kahdeksan keskeistä asetta Tairan opetusohjelmassa: bō, sai, tonfa, nunchaku, kama, tekko, tinbē-rochin ja surujin. Jokaisella on oma historiansa, tekniikkansa ja katansa.",
+          "Kahdeksan keskeistä asetta Taira-linjan opetusohjelmassa: bō, sai, tonfa, nunchaku, kama, tekkō, tinbē-rochin ja surujin. Jokaisella on oma historiansa, tekniikkansa ja katansa.",
         href: "/aseet/",
-        imgAlt: "Kahdeksan perinteistä okinawalaista asetta seinällä",
+        imgAlt: "Kahdeksan perinteistä Ryukyu-kobudon asetta seinällä",
         imgSrc: "/img/card-weapons-display.png",
       },
       {
         title: "Kata",
         description:
-          "Miten katanimet ylittävät tyylirajat — sama perhe, kuten Sakugawa no Kon tai Hamahiga no Sai, esiintyy Tairan ja Matayoshin sekä karaten aseopetusohjelmissa.",
+          "Katanimet ylittävät tyylirajat: sellaiset kataperheet kuin Sakugawa no Kon ja Hamahiga no Sai esiintyvät Taira-linjan, Matayoshi Kobudōn ja karaten aseopetuksessa.",
         href: "/kata/",
-        imgAlt: "Kalligrafinen katanimien merkintä",
+        imgAlt: "Kalligrafisesti kirjoitetut katanimet",
         imgSrc: "/img/card-kata-scroll.png",
       },
       {
         title: "Tutkimus",
         description:
-          "Keskeiset japaninkieliset teokset ja hakuteokset Ryukyu-saarten aseellisten kamppailulajien tutkimiseen — sotaa edeltävistä antologioista nykyajan okinawalaisen karaten ja kobudon tietosanakirjoihin.",
+          "Keskeisiä japaninkielisiä teoksia ja hakuteoksia Ryukyu-saarten asetaitojen tutkimiseen — sotaa edeltävistä kokoelmista nykyajan okinawalaisen karaten ja kobudon tietosanakirjoihin.",
         href: "/tutkimus",
-        imgAlt: "Pino japanilaisia kamppailulajien hakuteoksia",
+        imgAlt: "Pino japanilaisia kamppailulajien tutkimus- ja hakuteoksia",
         imgSrc: "/img/card-research-books.png",
       },
       {
         title: "Tietoja",
         description:
-          "Tietoja tästä sivustosta, sen tarkoituksesta ja laajuudesta sekä siitä, miten voit osallistua jatkuvaan tutkimushankkeeseen korjauksilla tai lisälähteillä.",
+          "Tietoa sivuston tarkoituksesta ja laajuudesta sekä tavoista osallistua jatkuvaan tutkimushankkeeseen korjauksilla tai lisälähteillä.",
         href: "/tietoja",
-        imgAlt: "Abstrakti tutkimus- ja dokumentaatiokonsepti",
+        imgAlt: "Tutkimusta ja dokumentointia kuvaava abstrakti sommitelma",
         imgSrc: "/img/card-about-journal.png",
       },
     ],
   },
   en: {
-    heroAlt: "Traditional Okinawan kobudo weapons against a dojo wall",
+    heroAlt: "Traditional Ryukyu kobudo weapons against a training-hall wall",
     heroSubtitle:
-      "The weapon arts of the Ryukyu Islands — their history, lineages, tools and kata. A research resource tracing traditions from the Ryukyu Kingdom to the present day.",
+      "The weapon arts of the Ryukyu Islands: their history, lineages, weapons and kata. A research resource tracing these traditions from the Ryukyu Kingdom to the present day.",
     cardsHeading: "Explore the site",
     readMore: "Read more →",
-    cardAria: (title) => `Go to ${title} section`,
+    cardAria: (title) => `Go to the ${title} section`,
     layoutDescription:
-      "Ryukyuan weapon-based martial arts — history, styles and kata. A research resource with verifiable sources.",
-    ogTitle: "Ryukyu Kobudo — Ryukyuan Weapon Arts",
+      "The weapon arts of the Ryukyu Islands: history, styles and kata. A research resource supported by verifiable sources.",
+    ogTitle: "Ryukyu Kobudo — Weapon Arts of the Ryukyu Islands",
     ogDescription:
-      "History, lineages, weapons and kata of the Ryukyu Islands' weapon-based martial arts traditions — a research resource.",
-    jsonLdDescription: "Ryukyuan weapon-based martial arts — history, styles and kata",
+      "The history, lineages, weapons and kata of the Ryukyu Islands' weapon arts — a research resource.",
+    jsonLdDescription: "The weapon arts of the Ryukyu Islands: history, styles and kata",
     cards: [
       {
         title: "History",
         description:
-          "From the Ryukyu Kingdom through the Pechin warrior class to the modern preservation work of Taira Shinken. Trace how these weapon arts survived centuries of political change.",
+          "From the Ryukyu Kingdom and the pechin warrior class to the modern preservation work of Taira Shinken. Trace how these weapon arts survived centuries of political change.",
         href: "/historia/",
-        imgAlt: "Imagined map of the Ryukyu Islands with old calligraphy",
+        imgAlt: "Imagined map of the Ryukyu Islands with historic calligraphy",
         imgSrc: "/img/card-ryukyu-map.png",
       },
       {
         title: "Styles and Schools",
         description:
-          "Ryukyu Kobujutsu, Matayoshi Kobudo, Yamane-ryū and others — each lineage carries distinct technical approaches and a unique transmission from named masters.",
+          "Ryūkyū Kobujutsu, Matayoshi Kobudō, Yamane-ryū and others — each lineage has its own techniques and traditions passed down by named teachers.",
         href: "/tyylit/",
-        imgAlt: "Lineage chart of Okinawan kobudo styles",
+        imgAlt: "Lineage chart of Ryukyu kobudo styles",
         imgSrc: "/img/card-lineage-scroll.png",
       },
       {
         title: "Traditional Weapons",
         description:
-          "Eight core weapons form the Taira curriculum: bō, sai, tonfa, nunchaku, kama, tekko, tinbē-rochin and surujin. Each has its own history, technique and kata.",
+          "Eight core weapons form the Taira-line curriculum: bō, sai, tonfa, nunchaku, kama, tekkō, tinbē-rochin and surujin. Each has its own history, techniques and kata.",
         href: "/aseet/",
-        imgAlt: "Eight traditional Okinawan weapons displayed on a wall",
+        imgAlt: "Eight traditional Ryukyu kobudo weapons displayed on a wall",
         imgSrc: "/img/card-weapons-display.png",
       },
       {
         title: "Kata",
         description:
-          "How kata names cross style boundaries — the same family such as Sakugawa no Kon or Hamahiga no Sai recurs across Taira, Matayoshi and karate-based weapon curricula.",
+          "Kata names cross style boundaries: families such as Sakugawa no Kon and Hamahiga no Sai recur in Taira-line, Matayoshi and karate weapon traditions.",
         href: "/kata/",
-        imgAlt: "Calligraphic rendition of kata name characters",
+        imgAlt: "Kata names rendered in calligraphy",
         imgSrc: "/img/card-kata-scroll.png",
       },
       {
         title: "Research",
         description:
-          "Core Japanese-language books and reference works for researching Ryukyu weapon arts — from pre-war anthologies to modern encyclopaedias of Okinawan karate and kobudo.",
+          "Key Japanese-language books and reference works for researching the weapon arts of the Ryukyu Islands — from pre-war anthologies to modern encyclopaedias of Okinawan karate and kobudo.",
         href: "/tutkimus",
-        imgAlt: "Stack of Japanese martial arts reference books",
+        imgAlt: "Stack of Japanese martial arts research and reference books",
         imgSrc: "/img/card-research-books.png",
       },
       {
         title: "About",
         description:
-          "About this site — its purpose, scope and how to contribute corrections or additional sources to this ongoing research project.",
+          "Learn about the site's purpose and scope, and how to contribute corrections or additional sources to this ongoing research project.",
         href: "/tietoja",
-        imgAlt: "Abstract representation of research and documentation",
+        imgAlt: "Abstract composition representing research and documentation",
         imgSrc: "/img/card-about-journal.png",
       },
     ],

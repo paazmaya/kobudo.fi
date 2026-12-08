@@ -7,8 +7,8 @@ import Metadata from "@theme-original/DocItem/Metadata";
 type DocItemMetadataProps = React.ComponentProps<typeof Metadata>;
 
 const SITE_PURPOSE_SUFFIX: Record<string, string> = {
-  fi: "Osa kobudo.fi-sivustoa, joka on tutkimusresurssi Ryukyu kobudon historiasta, tyyleistä, aseista ja katoista.",
-  en: "Part of kobudo.fi, a research resource on Ryukyu kobudo history, styles, weapons and kata.",
+  fi: "Osa kobudo.fi-sivustoa, joka tutkii Ryukyu-kobudon historiaa, tyylejä, aseita ja katoja.",
+  en: "Part of kobudo.fi, a research resource on the history, styles, weapons and kata of Ryukyu kobudo.",
 };
 
 function toAbsoluteUrl(siteUrl: string, pathOrUrl: string): string {

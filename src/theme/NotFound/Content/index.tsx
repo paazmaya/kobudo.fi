@@ -29,8 +29,8 @@ export default function NotFoundContent(): React.ReactElement {
   const homeLinkText = isEn ? "Homepage" : "Etusivulle";
   const homeLinkUrl = isEn ? "/en/" : "/";
   const imgAlt = isEn
-    ? "Confused martial artist searching through ancient scrolls in a dimly lit traditional dojo library"
-    : "Hämmentynyt kamppailulajien harjoittaja etsimässä muinaisia kääröjä hämärässä perinteisessä dojo-kirjastossa";
+    ? "Puzzled martial artist searching through old scrolls in the dimly lit library of a traditional training hall"
+    : "Hämmentynyt kamppailulajien harrastaja etsii vanhoja kääröjä perinteisen harjoitussalin hämärästä kirjastosta";
 
   return (
     <main className="kb-not-found">

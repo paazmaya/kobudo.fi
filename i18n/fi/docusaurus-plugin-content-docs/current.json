@@ -1,6 +1,6 @@
 {
   "version.label": {
-    "message": "Next",
+    "message": "Nykyinen",
     "description": "The label for version current"
   },
   "sidebar.docsSidebar.category.Kata": {
@@ -12,11 +12,11 @@
     "description": "The label for category 'Historia' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Tyylit ja Koulukunnat": {
-    "message": "Tyylit ja Koulukunnat",
+    "message": "Tyylit ja koulukunnat",
     "description": "The label for category 'Tyylit ja Koulukunnat' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Perinteiset Aseet": {
-    "message": "Perinteiset Aseet",
+    "message": "Perinteiset aseet",
     "description": "The label for category 'Perinteiset Aseet' in sidebar 'docsSidebar'"
   }
 }

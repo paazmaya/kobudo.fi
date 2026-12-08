@@ -34,8 +34,8 @@ export default function ServerError(): React.ReactElement {
   const homeLinkText = isEn ? "Homepage" : "Etusivulle";
   const homeLinkUrl = isEn ? "/en/" : "/";
   const imgAlt = isEn
-    ? "Experienced craftswoman repairing a fallen wooden weapons rack in a traditional Okinawan dojo"
-    : "Kokenut käsityöläinen korjaamassa kaatunutta puista asetelinettä perinteisessä okinawalaisessa dojossa";
+    ? "Experienced craftswoman repairing a fallen wooden weapons rack in a traditional Okinawan training hall"
+    : "Kokenut käsityöläinen korjaa kaatunutta puista asetelinettä perinteisessä okinawalaisessa harjoitussalissa";
 
   return (
     <Layout title={pageTitle} description={description}>

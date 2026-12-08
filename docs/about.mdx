@@ -1,6 +1,6 @@
 ---
 sidebar_position: 6
-title: Tietoja Sivustosta
+title: Tietoja sivustosta
 slug: /tietoja
 description: "Tietoja tästä sivustosta: sen tarkoitus, laajuus, tekijät ja miten voit osallistua korjauksilla tai lisälähteillä."
 social_image: "/img/social/banner-about-desk-1200x630.jpg"
@@ -25,22 +25,22 @@ export const BuildDate = () => {
   className="kb-banner"
 />
 
-**kobudo.fi** on tutkimusresurssi, joka dokumentoi Ryukyu-saarten aseellisia kamppailulajeja. Se kattaa niiden historian, sukulinjat, työkalut ja katat, painottaen todennettavissa olevia lähteitä ja eri tyylien välistä vertailua.
+**kobudo.fi** on tutkimussivusto, joka dokumentoi Ryukyu-saarten aseellisia kamppailulajeja. Se käsittelee niiden historiaa, sukulinjoja, aseita ja katoja painottaen todennettavia lähteitä sekä eri tyylien välisiä vertailuja.
 
 ## Tarkoitus
 
 Sivuston tarkoituksena on:
 
-- Tarjota jäsennelty hakuteos Ryukyu kobudoa opiskeleville harrastajille ja tutkijoille
+- Tarjota jäsennelty hakuteos Ryukyu-kobudoa opiskeleville harrastajille ja tutkijoille
 - Kartoittaa katanimien perheet eri organisaatioiden välillä, osoittaen jaetut juuret ja eriytyneet haarat
-- Esittää historiallisen kontekstin Ryukyu-kuningaskunnan ajalta perinteen nykypäivän välittymiseen asti
+- Esittää historiallinen kehityskaari Ryukyu-kuningaskunnan ajasta perinteen nykyiseen välittymiseen
 - Luetteloida japaninkielisiä ensi- ja toissijaisia lähteitä jatkotutkimusta varten
 
 ## Laajuus
 
-Pääpaino on **aseellisissa ryukyulaisissa kamppailulajeissa** (古武道 / 古武術), erityisesti Taira Shinkenin sukulinjassa (Ryūkyū Kobujutsu Hozon Shinkōkai), Matayoshi Kobudossa ja Yamane-ryūssa. Sivusto ei pyri kattamaan aseetonta okinawalaista karatea paitsi silloin, kun se liittyy suoraan aseperinteiden välittymiseen.
+Pääpaino on **aseellisissa ryukyulaisissa kamppailulajeissa** (古武道 / 古武術), erityisesti Taira Shinkenin sukulinjassa (Ryūkyū Kobujutsu Hozon Shinkōkai), Matayoshi Kobudōssa ja Yamane-ryūssa. Sivusto ei pyri kattamaan aseetonta okinawalaista karatea paitsi silloin, kun se liittyy suoraan aseperinteiden välittymiseen.
 
-Sivusto on tarkoituksella laajennettavissa: jokainen osio on suunniteltu lähtökohdaksi, jossa on tilaa alaosioille, yksityiskohtaisille kata-analyyseille, opettajien elämäkerroille ja lähdevertailuille, joita lisätään ajan myötä.
+Sivustoa laajennetaan tarkoituksellisesti vaiheittain. Jokainen osio on lähtökohta, johon voidaan ajan mittaan lisätä yksityiskohtaisia kata-analyysejä, opettajien elämäkertoja ja lähdevertailuja.
 
 ## Kieli
 
@@ -48,16 +48,16 @@ Sivusto on **suomeksi** ja **englanniksi**. Suomenkielinen sisältö on tämän 
 
 ## Osallistuminen
 
-Jos huomaat virheen kata-nimissä, sukulinjojen yksityiskohdissa tai lähdetiedoissa, tai jos sinulla on lähteitä, jotka parantaisivat kattavuutta, osallistuminen on tervetullutta.
+Jos huomaat virheen katannimessä, sukulinjan yksityiskohdissa tai lähdetiedoissa, tai jos tiedät lähteen, joka täydentäisi sivustoa, osallistumisesi on tervetullutta.
 
-[Voit ilmoittaa ongelmasta (issue) tai ehdottaa muutosta vetopyynnöllä (pull request) projektin arkistossa](https://github.com/paazmaya/kobudo.fi/). Kaikissa muokkauksissa tulee viitata lähteisiin; lähteettömiä väitteitä ei lisätä sisältösivuille.
+[Voit ilmoittaa ongelmasta (issue) tai ehdottaa muutosta vetopyynnöllä (pull request) projektin arkistossa](https://github.com/paazmaya/kobudo.fi/). Kaikissa muokkauksissa on viitattava lähteisiin; lähteettömiä väitteitä ei lisätä sisältösivuille.
 
 ## Tekniikka
 
-Sivusto on rakennettu [Docusaurus](https://docusaurus.io/) -työkalulla ja julkaistu staattisena sivustona osoitteessa [kobudo.fi](https://kobudo.fi). Sisältö on kirjoitettu Markdownilla ja [MDX:llä](https://mdxjs.com/). Käyttöliittymäkehys on [React](https://react.dev/), ja tyylityksessä on käytetty [Tailwind CSS](https://tailwindcss.com/) -kehystä. Koontityökalut käyttävät [TypeScriptiä](https://www.typescriptlang.org/) [Node.js:ssä](https://nodejs.org/en).
+Sivusto on rakennettu [Docusauruksella](https://docusaurus.io/) ja julkaistu staattisena osoitteessa [kobudo.fi](https://kobudo.fi). Sisältö on kirjoitettu Markdownilla ja [MDX:llä](https://mdxjs.com/). Käyttöliittymä on toteutettu [Reactilla](https://react.dev/), ja tyyleissä on käytetty [Tailwind CSS:ää](https://tailwindcss.com/). Koontityökalut käyttävät [TypeScriptiä](https://www.typescriptlang.org/) [Node.js:ssa](https://nodejs.org/en).
 
 Koko tekstin haku on toteutettu paikallisesti [docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local) -laajennuksen avulla, eikä se vaadi ulkoista hakupalvelua. Suunnittelu tähtää [WCAG 2.2 Level AAA](https://www.w3.org/TR/WCAG22/) -saavutettavuusvaatimusten täyttämiseen kauttaaltaan.
 
-Valikoidut sivuston kuvat luodaan paikallisesti [ComfyUI:lla](https://github.com/comfyanonymous/ComfyUI) käyttäen mukautettua ERNIE-image-mallin työnkulkua. Kuvien luominen paikallisesti pitää kehotteiden iteroinnin nopeana, tekee tulosteista toistettavia ja välttää kolmannen osapuolen kuvarajapintojen riippuvuudet visuaalisille resursseille.
+Valikoidut sivuston kuvat luodaan paikallisesti [ComfyUI:lla](https://github.com/comfyanonymous/ComfyUI) mukautetulla ERNIE-image-mallin työnkululla. Paikallinen kuvien luominen nopeuttaa kehotteiden iterointia, tekee tuloksista toistettavia ja vähentää riippuvuutta kolmannen osapuolen kuvarajapinnoista.
 
 Tämä sivusto on viimeksi rakennettu **<BuildDate />**.

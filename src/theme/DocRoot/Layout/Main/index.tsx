@@ -1,6 +1,6 @@
 import React, { type ReactNode } from "react";
 import clsx from "clsx";
-import Translate from "@docusaurus/Translate";
+import Translate, { translate } from "@docusaurus/Translate";
 import { useLocation } from "@docusaurus/router";
 import { useDocsSidebar } from "@docusaurus/plugin-content-docs/client";
 import DocSidebarItems from "@theme/DocSidebarItems";
@@ -24,7 +24,14 @@ export default function DocRootLayoutMain({ hiddenSidebarContainer, children }: 
       )}
     >
       {sidebar && (
-        <nav className={styles.mobileSidebarNav} aria-label="Docs navigation">
+        <nav
+          className={styles.mobileSidebarNav}
+          aria-label={translate({
+            id: "theme.docs.mobileSubnav.navAriaLabel",
+            message: "Section navigation",
+            description: "ARIA label for mobile section navigation",
+          })}
+        >
           <div className={styles.mobileSidebarNavHeader}>
             <Translate
               id="theme.docs.mobileSubnav.title"

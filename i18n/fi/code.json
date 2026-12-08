@@ -28,11 +28,11 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "Asiakirjojen sivupalkki",
+    "message": "Sisältönavigaatio",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.paginator.navAriaLabel": {
-    "message": "Dokumenttisivujen navigaatio",
+    "message": "Sivunavigaatio",
     "description": "The ARIA label for the docs pagination"
   },
   "theme.docs.paginator.previous": {
@@ -112,7 +112,7 @@
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
-    "message": "Ota yhteyttä sivun omistajaan, joka linkitti sinut tähän osoitteeseen.",
+    "message": "Ilmoita rikkinäisestä linkistä sinut tänne ohjanneen sivuston ylläpitäjälle.",
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
@@ -120,7 +120,7 @@
     "description": "The label used by the button on the collapsible TOC component"
   },
   "theme.TOCCollapsible.navAriaLabel": {
-    "message": "Toissijainen",
+    "message": "Sivun sisällys",
     "description": "The ARIA label for the table of contents secondary navigation"
   },
   "theme.docs.breadcrumbs.home": {
@@ -134,6 +134,10 @@
   "theme.docs.mobileSubnav.title": {
     "message": "Tässä osiossa",
     "description": "Title for mobile docs sub navigation"
+  },
+  "theme.docs.mobileSubnav.navAriaLabel": {
+    "message": "Osion navigaatio",
+    "description": "ARIA label for mobile section navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
     "message": "Sulje navigointipalkki",
@@ -212,14 +216,14 @@
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "Hae dokumentaatiosta",
+    "message": "Hae sivustolta",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
     "message": "Kaikkialta"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "1 dokumentti löydetty|{count} dokumenttia löydetty",
+    "message": "1 sivu löytyi|{count} sivua löytyi",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
@@ -263,126 +267,126 @@
     "description": "The draft content banner message"
   },
   "theme.blog.archive.title": {
-    "message": "Archive",
+    "message": "Arkisto",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "Archive",
+    "message": "Arkisto",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
-    "message": "Blog list page navigation",
+    "message": "Blogiluettelon sivunavigaatio",
     "description": "The ARIA label for the blog pagination"
   },
   "theme.blog.paginator.newerEntries": {
-    "message": "Newer entries",
+    "message": "Uudemmat merkinnät",
     "description": "The label used to navigate to the newer blog posts page (previous page)"
   },
   "theme.blog.paginator.olderEntries": {
-    "message": "Older entries",
+    "message": "Vanhemmat merkinnät",
     "description": "The label used to navigate to the older blog posts page (next page)"
   },
   "theme.blog.post.paginator.navAriaLabel": {
-    "message": "Blog post page navigation",
+    "message": "Blogimerkintöjen sivunavigaatio",
     "description": "The ARIA label for the blog posts pagination"
   },
   "theme.blog.post.paginator.newerPost": {
-    "message": "Newer post",
+    "message": "Uudempi merkintä",
     "description": "The blog post button label to navigate to the newer/previous post"
   },
   "theme.blog.post.paginator.olderPost": {
-    "message": "Older post",
+    "message": "Vanhempi merkintä",
     "description": "The blog post button label to navigate to the older/next post"
   },
   "theme.tags.tagsPageLink": {
-    "message": "View all tags",
+    "message": "Näytä kaikki tunnisteet",
     "description": "The label of the link targeting the tag list page"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "One doc tagged|{count} docs tagged",
+    "message": "Yksi dokumentti tunnisteella|{count} dokumenttia tunnisteella",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "{nDocsTagged} with \"{tagName}\"",
+    "message": "{nDocsTagged} \"{tagName}\"",
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
-    "message": "Version: {versionLabel}"
+    "message": "Versio: {versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
-    "message": "This is unreleased documentation for {siteTitle} {versionLabel} version.",
+    "message": "Tämä on julkaisematon dokumentaatio sivuston {siteTitle} versiolle {versionLabel}.",
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
-    "message": "This is documentation for {siteTitle} {versionLabel}, which is no longer actively maintained.",
+    "message": "Tämä on sivuston {siteTitle} versiota {versionLabel} koskevaa dokumentaatiota, jota ei enää ylläpidetä aktiivisesti.",
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
-    "message": "For up-to-date documentation, see the {latestVersionLink} ({versionLabel}).",
+    "message": "Ajantasainen dokumentaatio on saatavilla: {latestVersionLink} ({versionLabel}).",
     "description": "The label used to tell the user to check the latest version"
   },
   "theme.docs.versions.latestVersionLinkLabel": {
-    "message": "latest version",
+    "message": "uusin versio",
     "description": "The label used for the latest version suggestion link label"
   },
   "theme.common.editThisPage": {
-    "message": "Edit this page",
+    "message": "Muokkaa tätä sivua",
     "description": "The link label to edit the current page"
   },
   "theme.lastUpdated.atDate": {
-    "message": " on {date}",
+    "message": " {date}",
     "description": "The words used to describe on which date a page has been last updated"
   },
   "theme.lastUpdated.byUser": {
-    "message": " by {user}",
+    "message": ", muokkaaja {user}",
     "description": "The words used to describe by who the page has been last updated"
   },
   "theme.lastUpdated.lastUpdatedAtBy": {
-    "message": "Last updated{atDate}{byUser}",
+    "message": "Päivitetty viimeksi{atDate}{byUser}",
     "description": "The sentence used to display when a page has been last updated, and by who"
   },
   "theme.blog.sidebar.navAriaLabel": {
-    "message": "Blog recent posts navigation",
+    "message": "Blogin uusimpien merkintöjen navigaatio",
     "description": "The ARIA label for recent posts in the blog sidebar"
   },
   "theme.blog.post.readMore": {
-    "message": "Read more",
+    "message": "Lue lisää",
     "description": "The label used in blog post item excerpts to link to full blog posts"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "Read more about {title}",
+    "message": "Lue lisää: {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
-    "message": "One min read|{readingTime} min read",
+    "message": "Lukuaika 1 minuutti|Lukuaika {readingTime} minuuttia",
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.post.plurals": {
-    "message": "One post|{count} posts",
+    "message": "Yksi merkintä|{count} merkintää",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "{nPosts} tagged with \"{tagName}\"",
+    "message": "{nPosts} tunnisteella \"{tagName}\"",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
-    "message": "{authorName} - {nPosts}",
+    "message": "{authorName} – {nPosts}",
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "Kirjoittajat",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {
-    "message": "View all authors",
+    "message": "Näytä kaikki kirjoittajat",
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "This author has not written any posts yet.",
+    "message": "Tämä kirjoittaja ei ole vielä julkaissut merkintöjä.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "1 item|{count} items",
+    "message": "1 sivu|{count} sivua",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   }
 }

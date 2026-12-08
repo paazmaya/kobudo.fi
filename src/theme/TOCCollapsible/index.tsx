@@ -12,7 +12,7 @@ export default function TOCCollapsibleWrapper(props: Props): ReactElement {
     <nav
       aria-label={translate({
         id: "theme.TOCCollapsible.navAriaLabel",
-        message: "Secondary",
+        message: "Page contents",
         description: "The ARIA label for the table of contents secondary navigation",
       })}
     >
