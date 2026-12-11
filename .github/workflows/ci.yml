@@ -69,7 +69,7 @@ jobs:
 
       - name: Run Playwright tests
         id: playwright
-        # Runs "npm run serve"
+        # Runs "npm run serve" which expects that build step has run
         run: npm test
 
       - name: Verify coverage report
