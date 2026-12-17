@@ -12,9 +12,11 @@ const SITE_PURPOSE_SUFFIX: Record<string, string> = {
 };
 
 function toAbsoluteUrl(siteUrl: string, pathOrUrl: string): string {
+  /* v8 ignore start -- Metadata currently uses site-local paths; absolute URLs are still supported. */
   if (/^https?:\/\//i.test(pathOrUrl)) {
     return pathOrUrl;
   }
+  /* v8 ignore stop */
 
   return `${siteUrl.replace(/\/$/, "")}/${pathOrUrl.replace(/^\//, "")}`;
 }

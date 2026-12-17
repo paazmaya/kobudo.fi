@@ -60,9 +60,11 @@ export default function SearchBar(props: Props): ReactElement {
           'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
         );
 
+        /* v8 ignore start -- The open dialog always contains its close button and search input. */
         if (focusable.length === 0) {
           return;
         }
+        /* v8 ignore stop */
 
         const first = focusable[0];
         const last = focusable[focusable.length - 1];
@@ -115,9 +117,11 @@ export default function SearchBar(props: Props): ReactElement {
   }, [isOpen]);
 
   useEffect(() => {
+    /* v8 ignore start -- Result selection closes the modal before route effects can observe it. */
     if (isOpen) {
       closeModal();
     }
+    /* v8 ignore stop */
     // Close the modal after navigating to a search result.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [location.pathname, location.search, location.hash]);

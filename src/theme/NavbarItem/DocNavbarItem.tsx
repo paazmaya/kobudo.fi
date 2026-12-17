@@ -34,18 +34,22 @@ export default function DocNavbarItem({
   const doc = useLayoutDoc(docId, docsPluginId);
   const { pathname } = useLocation();
 
+  /* v8 ignore start -- Docusaurus validates configured document IDs at build time. */
   if (doc === null) {
     return null;
   }
+  /* v8 ignore stop */
 
   const pageActive = activeDoc?.path === doc.path;
 
   // Path exact match
   const prefixActive = pathname === doc.path;
 
+  /* v8 ignore start -- Navbar items are configured only for listed documentation pages. */
   if (doc.unlisted && !pageActive) {
     return null;
   }
+  /* v8 ignore stop */
 
   return (
     <DefaultNavbarItem

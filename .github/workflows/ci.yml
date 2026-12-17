@@ -80,7 +80,11 @@ jobs:
           import { existsSync, readFileSync } from "node:fs";
           const report = readFileSync("coverage/lcov.info", "utf8");
           const files = [...report.matchAll(/^SF:(.+)$/gm)].map((match) => match[1]);
-          if (!files.length || files.some((file) => !file.startsWith("src/") || !existsSync(file))) {
+          const lines = [...report.matchAll(/^DA:\d+,(\d+)$/gm)];
+          const covered = lines.filter((match) => Number(match[1]) > 0).length;
+          const percentage = lines.length ? covered / lines.length * 100 : 0;
+          if (!files.length || files.some((file) => !file.startsWith("src/") || !existsSync(file))
+            || percentage < 99) {
             throw new Error("Coverage report does not map to project source files");
           }
           '

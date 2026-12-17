@@ -47,7 +47,12 @@ test.describe("navigation", () => {
 
       // Expect to see both English andSuomi options in the mobile menu
       await expect(mobileNav.getByRole("link", { name: "Suomi" })).toBeVisible();
-      await expect(mobileNav.getByRole("link", { name: "English" })).toBeVisible();
+      const englishLink = mobileNav.getByRole("link", { name: "English" });
+      await expect(englishLink).toBeVisible();
+      await englishLink.click();
+      await expect
+        .poll(() => page.evaluate(() => localStorage.getItem("kobudo-locale")))
+        .toBe("en");
     });
   });
 });

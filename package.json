@@ -31,6 +31,7 @@
     "typecheck": "tsc",
     "check-external-links": "node scripts/check-external-md-links.mjs",
     "test": "playwright test",
+    "coverage": "PLAYWRIGHT_COVERAGE=1 docusaurus build --no-minify && PLAYWRIGHT_COVERAGE=1 playwright test",
     "test:ui": "playwright test --ui",
     "test:debug": "playwright test --debug"
   },

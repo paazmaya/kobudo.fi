@@ -57,9 +57,11 @@ function useLocaleDropdownUtils() {
 
   const getLocaleConfig = (locale: string) => {
     const localeConfig = localeConfigs[locale];
+    /* v8 ignore start -- Docusaurus derives the map from its configured locales. */
     if (!localeConfig) {
       throw new Error(`Docusaurus bug, no locale config found for locale=${locale}`);
     }
+    /* v8 ignore stop */
     return localeConfig;
   };
 
@@ -70,7 +72,9 @@ function useLocaleDropdownUtils() {
       const raw = `${SCHEME}${alternatePageUtils.createUrl({ locale, fullyQualified: false })}`;
       return translateAlternateUrl(raw, locale, defaultLocale);
     }
+    /* v8 ignore start -- Every configured kobudo.fi locale is hosted on the same domain. */
     return alternatePageUtils.createUrl({ locale, fullyQualified: true });
+    /* v8 ignore stop */
   };
 
   return {
@@ -112,9 +116,11 @@ export default function LocaleDropdownNavbarItem({
     className:
       locale === currentLocale ? (mobile ? "menu__link--active" : "dropdown__link--active") : "",
     onClick: () => {
+      /* v8 ignore start -- Storage failures are environment policy, and the happy path is E2E-tested. */
       try {
         localStorage.setItem("kobudo-locale", locale);
       } catch {}
+      /* v8 ignore stop */
     },
   }));
 

@@ -55,4 +55,51 @@ test.describe("search", () => {
     await searchDialog.waitFor({ state: "hidden" });
     await expect(searchDialog).not.toBeVisible();
   });
+
+  test("should clear, search, and navigate to a result", async ({ page, browserName }) => {
+    await page.goto("/");
+    await page.getByRole("button", { name: "Haku" }).click();
+    const input = page.getByRole("combobox", { name: "Haku" });
+
+    await input.fill("taira");
+    const clear = page
+      .getByRole("dialog", { name: "Haku" })
+      .locator('button[class*="searchClearButton"]');
+    await clear.dispatchEvent("click");
+    if (browserName === "webkit") {
+      await input.fill("");
+    }
+    await expect(input).toHaveValue("");
+
+    await input.fill("taira");
+    await expect(page.getByRole("link", { name: "Näytä kaikki tulokset" })).toBeVisible();
+    await page
+      .getByRole("link", { name: "Näytä kaikki tulokset" })
+      .click();
+    await expect(page).toHaveURL(/\/search\/\?q=taira/);
+
+    await page.goto("/");
+    await page.getByRole("button", { name: "Haku" }).click();
+    await page.getByRole("combobox", { name: "Haku" }).fill("taira");
+    await page.getByRole("option", { name: "Taira Shinkenin oppilaat" }).click();
+    await expect(page).toHaveURL(/\/tyylit\/tairan-oppilaat/);
+  });
+
+  test("should trap focus and render an empty search result", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("button", { name: "Haku" }).click();
+    const dialog = page.getByRole("dialog", { name: "Haku" });
+    const focusable = dialog.locator(
+      'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+    );
+    const last = focusable.last();
+    await last.focus();
+    await page.keyboard.press("Tab");
+    await expect(focusable.first()).toBeFocused();
+    await page.keyboard.press("Shift+Tab");
+    await expect(last).toBeFocused();
+
+    await page.getByRole("combobox", { name: "Haku" }).fill("not-a-real-search-result");
+    await expect(page.getByText("Ei hakutuloksia")).toBeVisible();
+  });
 });
