@@ -1,4 +1,4 @@
-# kobudo.fi
+# kobudo.fi (古武道)
 
 > Bilingual research resource for Ryukyu kobudo weapon-based martial arts — history, styles, weapons, and kata lineages.
 
@@ -6,6 +6,12 @@
 [![CI](https://github.com/paazmaya/kobudo.fi/actions/workflows/ci.yml/badge.svg)](https://github.com/paazmaya/kobudo.fi/actions/workflows/ci.yml)
 
 **kobudo.fi** is a static documentation website built with [Docusaurus 3](https://docusaurus.io/), [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), and [Tailwind CSS 4](https://tailwindcss.com/). It documents Okinawan and Ryukyuan weapon traditions (such as the Taira Shinken lineage, Matayoshi Kobudo, and Yamane-ryū) with verifiable primary and secondary sources.
+
+## Background for the project name
+
+The Japanese word `kobudo` (古武道) means old martial arts and is commonly used for the traditional Okinawan and Ryukyuan weapon practices documented by this site. The name identifies the project's subject directly.
+
+[Read more about why these martial arts are important for me at `karatejukka.fi`.](https://karatejukka.fi)
 
 ---
 
@@ -114,6 +120,10 @@ The SonarCloud project must be imported with automatic analysis disabled.
 - **DNS**: [deSEC.io](https://desec.io/) (`ns1.desec.io`, `ns2.desec.org`) with DNSSEC enabled — [desec-stack source](https://github.com/desec-io/desec-stack/)
 - **Static Hosting**: [statichost.eu](https://www.statichost.eu/) — routing and redirects configured in `static/_redirects` ([routing docs](https://www.statichost.eu/docs/routing/))
 - **Email**: [Migadu.com](https://www.migadu.com/) (Micro plan)
+
+## Version history
+
+[Changes happening across different versions and upcoming changes are tracked in the `CHANGELOG.md` file.](CHANGELOG.md)
 
 ## License
 

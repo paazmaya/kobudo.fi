@@ -1,4 +1,4 @@
-# Changelog of kobudo.fi
+# Version history for kobudo.fi (古武道)
 
 All notable changes to this project will be documented in this file.
 

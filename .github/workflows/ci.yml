@@ -20,7 +20,7 @@ permissions: {}
 
 jobs:
   lint-and-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     env:
       PLAYWRIGHT_COVERAGE: "1"
     permissions:
@@ -39,7 +39,7 @@ jobs:
         run: git lfs pull
 
       - name: Setup Node.js
-        uses: chainguard-actions/actions-setup-node@0fc7fd914070e07cca22606e4cab3cfeaf43711d # v7.1.0
+        uses: chainguard-actions/actions-setup-node@e48c216084bced86b5920cab79ca959830ec540e # v7.2.0
         with:
           node-version: lts/*
           cache: "npm"
@@ -91,7 +91,7 @@ jobs:
 
       - name: SonarCloud scan
         if: ${{ !cancelled() && steps.coverage_report.outcome == 'success' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
-        uses: chainguard-actions/SonarSource-sonarqube-scan-action@43df256a783c68d883d9e02746cded2bd1e1258b # v8.4.1
+        uses: chainguard-actions/SonarSource-sonarqube-scan-action@35a2afdd66964a9c298fe1c85ebf9736071d4013 # v8.5.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
